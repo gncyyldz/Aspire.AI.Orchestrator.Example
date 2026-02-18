@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ArticleSummarizer.Api/ArticleSummarizer.Api.csproj" />
+  <Project Path="Aspire.AI.Orchestrator.Example.AppHost/Aspire.AI.Orchestrator.Example.AppHost.csproj" />
+  <Project Path="Aspire.AI.Orchestrator.Example.ServiceDefaults/Aspire.AI.Orchestrator.Example.ServiceDefaults.csproj" />
+</Solution>
